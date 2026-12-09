@@ -1,0 +1,13 @@
+{
+  "policy": "surplus",
+  "parent": "2eed238c68b66e30977e1f46fdbc6149dc88a18757dc7ba04bcfad5256ab2de0",
+  "code": "67f2031a86216a78eeacfc9d78a767a76d8743e834b983e88ddd80274fd1dce6",
+  "station_sha256": {
+    "46025": "5f25c9bce35186aa0ee4544db11c4ffc1b7feea88af1fe87926bdc664842ad86",
+    "46069": "1dd0c3fb052d6c5b0b3c6a43d658c2fed35177ea9f55fdb429420e4734a1f006"
+  },
+  "holdout_year": 2023,
+  "seed_base": 179000000,
+  "layouts_per_block": 16,
+  "blocks": 26
+}

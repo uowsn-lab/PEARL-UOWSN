@@ -1,0 +1,1122 @@
+{
+  "overall": {
+    "simple": {
+      "n": 2808,
+      "positive": {
+        "n": 1584,
+        "hits": 1556,
+        "gains": 0,
+        "losses": 0
+      },
+      "negative": {
+        "n": 1008,
+        "hits": 852,
+        "gains": 3,
+        "losses": 0
+      },
+      "wrong": 0,
+      "unresolved_truth": 216,
+      "means": {
+        "post_bytes": 127.59401709401709,
+        "time": 34.822649572649574,
+        "auv_energy4": 79.70726495726495
+      },
+      "queries": 2646,
+      "accepted": 2091
+    },
+    "guided": {
+      "n": 2808,
+      "positive": {
+        "n": 1584,
+        "hits": 1556,
+        "gains": 0,
+        "losses": 0
+      },
+      "negative": {
+        "n": 1008,
+        "hits": 849,
+        "gains": 3,
+        "losses": 3
+      },
+      "wrong": 0,
+      "unresolved_truth": 216,
+      "means": {
+        "post_bytes": 109.12143874643874,
+        "time": 37.10149572649573,
+        "auv_energy4": 82.3258547008547
+      },
+      "queries": 2394,
+      "accepted": 1902
+    },
+    "selective": {
+      "n": 2808,
+      "positive": {
+        "n": 1584,
+        "hits": 1556,
+        "gains": 0,
+        "losses": 0
+      },
+      "negative": {
+        "n": 1008,
+        "hits": 846,
+        "gains": 0,
+        "losses": 3
+      },
+      "wrong": 0,
+      "unresolved_truth": 216,
+      "means": {
+        "post_bytes": 104.13995726495726,
+        "time": 37.379273504273506,
+        "auv_energy4": 82.60363247863248
+      },
+      "queries": 1359,
+      "accepted": 1047
+    },
+    "paced": {
+      "n": 2808,
+      "positive": {
+        "n": 1584,
+        "hits": 1553,
+        "gains": 0,
+        "losses": 3
+      },
+      "negative": {
+        "n": 1008,
+        "hits": 850,
+        "gains": 4,
+        "losses": 3
+      },
+      "wrong": 0,
+      "unresolved_truth": 216,
+      "means": {
+        "post_bytes": 128.14743589743588,
+        "time": 35.22008547008547,
+        "auv_energy4": 80.10470085470085
+      },
+      "queries": 2646,
+      "accepted": 2091
+    },
+    "compact": {
+      "n": 2808,
+      "positive": {
+        "n": 1584,
+        "hits": 1556,
+        "gains": 0,
+        "losses": 0
+      },
+      "negative": {
+        "n": 1008,
+        "hits": 852,
+        "gains": 3,
+        "losses": 0
+      },
+      "wrong": 0,
+      "unresolved_truth": 216,
+      "means": {
+        "post_bytes": 143.42272079772079,
+        "time": 34.56944444444444,
+        "auv_energy4": 79.45405982905983
+      },
+      "queries": 2646,
+      "accepted": 2091
+    },
+    "paced_only": {
+      "n": 2808,
+      "positive": {
+        "n": 1584,
+        "hits": 1553,
+        "gains": 0,
+        "losses": 3
+      },
+      "negative": {
+        "n": 1008,
+        "hits": 850,
+        "gains": 4,
+        "losses": 3
+      },
+      "wrong": 0,
+      "unresolved_truth": 216,
+      "means": {
+        "post_bytes": 128.14743589743588,
+        "time": 37.791666666666664,
+        "auv_energy4": 82.67628205128206
+      },
+      "queries": 2646,
+      "accepted": 2091
+    },
+    "reserve": {
+      "n": 2808,
+      "positive": {
+        "n": 1584,
+        "hits": 1557,
+        "gains": 1,
+        "losses": 0
+      },
+      "negative": {
+        "n": 1008,
+        "hits": 852,
+        "gains": 3,
+        "losses": 0
+      },
+      "wrong": 0,
+      "unresolved_truth": 216,
+      "means": {
+        "post_bytes": 143.42058404558404,
+        "time": 34.68482905982906,
+        "auv_energy4": 79.56944444444444
+      },
+      "queries": 2646,
+      "accepted": 2091
+    },
+    "spread": {
+      "n": 2808,
+      "positive": {
+        "n": 1584,
+        "hits": 1553,
+        "gains": 0,
+        "losses": 3
+      },
+      "negative": {
+        "n": 1008,
+        "hits": 853,
+        "gains": 4,
+        "losses": 0
+      },
+      "wrong": 0,
+      "unresolved_truth": 216,
+      "means": {
+        "post_bytes": 143.43019943019942,
+        "time": 34.62713675213675,
+        "auv_energy4": 79.51175213675214
+      },
+      "queries": 2646,
+      "accepted": 2091
+    },
+    "short": {
+      "n": 2808,
+      "positive": {
+        "n": 1584,
+        "hits": 1557,
+        "gains": 1,
+        "losses": 0
+      },
+      "negative": {
+        "n": 1008,
+        "hits": 852,
+        "gains": 3,
+        "losses": 0
+      },
+      "wrong": 0,
+      "unresolved_truth": 216,
+      "means": {
+        "post_bytes": 127.58119658119658,
+        "time": 34.763888888888886,
+        "auv_energy4": 79.64850427350427
+      },
+      "queries": 2646,
+      "accepted": 2091
+    },
+    "tail": {
+      "n": 2808,
+      "positive": {
+        "n": 1584,
+        "hits": 1556,
+        "gains": 0,
+        "losses": 0
+      },
+      "negative": {
+        "n": 1008,
+        "hits": 852,
+        "gains": 3,
+        "losses": 0
+      },
+      "wrong": 0,
+      "unresolved_truth": 216,
+      "means": {
+        "post_bytes": 143.42485754985756,
+        "time": 34.75747863247863,
+        "auv_energy4": 79.64209401709402
+      },
+      "queries": 2646,
+      "accepted": 2091
+    },
+    "blind": {
+      "n": 2808,
+      "positive": {
+        "n": 1584,
+        "hits": 1557,
+        "gains": 1,
+        "losses": 0
+      },
+      "negative": {
+        "n": 1008,
+        "hits": 846,
+        "gains": 0,
+        "losses": 3
+      },
+      "wrong": 0,
+      "unresolved_truth": 216,
+      "means": {
+        "post_bytes": 127.23397435897436,
+        "time": 35.45619658119658,
+        "auv_energy4": 80.34081196581197
+      },
+      "queries": 2646,
+      "accepted": 2109
+    },
+    "coverage": {
+      "n": 2808,
+      "positive": {
+        "n": 1584,
+        "hits": 1556,
+        "gains": 0,
+        "losses": 0
+      },
+      "negative": {
+        "n": 1008,
+        "hits": 849,
+        "gains": 0,
+        "losses": 0
+      },
+      "wrong": 0,
+      "unresolved_truth": 216,
+      "means": {
+        "post_bytes": 137.69622507122506,
+        "time": 37.33867521367522,
+        "auv_energy4": 82.2232905982906
+      },
+      "queries": 0,
+      "accepted": 0
+    },
+    "adaptive": {
+      "n": 2808,
+      "positive": {
+        "n": 1584,
+        "hits": 1557,
+        "gains": 1,
+        "losses": 0
+      },
+      "negative": {
+        "n": 1008,
+        "hits": 852,
+        "gains": 3,
+        "losses": 0
+      },
+      "wrong": 0,
+      "unresolved_truth": 216,
+      "means": {
+        "post_bytes": 135.42165242165242,
+        "time": 36.81303418803419,
+        "auv_energy4": 81.69764957264957
+      },
+      "queries": 330,
+      "accepted": 276
+    },
+    "gated": {
+      "n": 2808,
+      "positive": {
+        "n": 1584,
+        "hits": 1557,
+        "gains": 1,
+        "losses": 0
+      },
+      "negative": {
+        "n": 1008,
+        "hits": 852,
+        "gains": 3,
+        "losses": 0
+      },
+      "wrong": 0,
+      "unresolved_truth": 216,
+      "means": {
+        "post_bytes": 96.14102564102564,
+        "time": 37.10363247863248,
+        "auv_energy4": 81.98824786324786
+      },
+      "queries": 330,
+      "accepted": 276
+    },
+    "gated_blind": {
+      "n": 2808,
+      "positive": {
+        "n": 1584,
+        "hits": 1557,
+        "gains": 1,
+        "losses": 0
+      },
+      "negative": {
+        "n": 1008,
+        "hits": 846,
+        "gains": 0,
+        "losses": 3
+      },
+      "wrong": 0,
+      "unresolved_truth": 216,
+      "means": {
+        "post_bytes": 95.78205128205128,
+        "time": 37.763888888888886,
+        "auv_energy4": 82.64850427350427
+      },
+      "queries": 330,
+      "accepted": 276
+    },
+    "gated_immediate": {
+      "n": 2808,
+      "positive": {
+        "n": 1584,
+        "hits": 1556,
+        "gains": 0,
+        "losses": 0
+      },
+      "negative": {
+        "n": 1008,
+        "hits": 852,
+        "gains": 3,
+        "losses": 0
+      },
+      "wrong": 0,
+      "unresolved_truth": 216,
+      "means": {
+        "post_bytes": 96.1474358974359,
+        "time": 37.151709401709404,
+        "auv_energy4": 82.03632478632478
+      },
+      "queries": 330,
+      "accepted": 276
+    },
+    "none": {
+      "n": 2808,
+      "positive": {
+        "n": 1584,
+        "hits": 1556,
+        "gains": 0,
+        "losses": 0
+      },
+      "negative": {
+        "n": 1008,
+        "hits": 849,
+        "gains": 0,
+        "losses": 0
+      },
+      "wrong": 0,
+      "unresolved_truth": 216,
+      "means": {
+        "post_bytes": 92.65598290598291,
+        "time": 37.699786324786324,
+        "auv_energy4": 82.5844017094017
+      },
+      "queries": 0,
+      "accepted": 0
+    }
+  },
+  "effect": {
+    "none": {
+      "delta_pp": 0.06313131313131314,
+      "ci95_pp": [
+        0.0,
+        0.20325203252032523
+      ],
+      "weather_blocks": 78,
+      "net_positive_blocks": 1,
+      "net_negative_blocks": 0
+    },
+    "simple": {
+      "delta_pp": 0.06313131313131314,
+      "ci95_pp": [
+        0.0,
+        0.20325203252032523
+      ],
+      "weather_blocks": 78,
+      "net_positive_blocks": 1,
+      "net_negative_blocks": 0
+    },
+    "gated_blind": {
+      "delta_pp": 0.0,
+      "ci95_pp": [
+        0.0,
+        0.0
+      ],
+      "weather_blocks": 78,
+      "net_positive_blocks": 0,
+      "net_negative_blocks": 0
+    },
+    "gated_immediate": {
+      "delta_pp": 0.06313131313131314,
+      "ci95_pp": [
+        0.0,
+        0.20325203252032523
+      ],
+      "weather_blocks": 78,
+      "net_positive_blocks": 1,
+      "net_negative_blocks": 0
+    }
+  },
+  "conditions": {
+    "standard/nominal": {
+      "none": {
+        "n": 312,
+        "positive": {
+          "n": 176,
+          "hits": 176,
+          "gains": 0,
+          "losses": 0
+        },
+        "negative": {
+          "n": 112,
+          "hits": 94,
+          "gains": 0,
+          "losses": 0
+        },
+        "wrong": 0,
+        "unresolved_truth": 24,
+        "means": {
+          "post_bytes": 86.75961538461539,
+          "time": 34.70192307692308,
+          "auv_energy4": 79.58653846153847
+        },
+        "queries": 0,
+        "accepted": 0
+      },
+      "simple": {
+        "n": 312,
+        "positive": {
+          "n": 176,
+          "hits": 176,
+          "gains": 0,
+          "losses": 0
+        },
+        "negative": {
+          "n": 112,
+          "hits": 94,
+          "gains": 0,
+          "losses": 0
+        },
+        "wrong": 0,
+        "unresolved_truth": 24,
+        "means": {
+          "post_bytes": 131.1602564102564,
+          "time": 30.881410256410255,
+          "auv_energy4": 75.76602564102564
+        },
+        "queries": 294,
+        "accepted": 281
+      },
+      "gated": {
+        "n": 312,
+        "positive": {
+          "n": 176,
+          "hits": 176,
+          "gains": 0,
+          "losses": 0
+        },
+        "negative": {
+          "n": 112,
+          "hits": 94,
+          "gains": 0,
+          "losses": 0
+        },
+        "wrong": 0,
+        "unresolved_truth": 24,
+        "means": {
+          "post_bytes": 91.12179487179488,
+          "time": 34.2275641025641,
+          "auv_energy4": 79.11217948717949
+        },
+        "queries": 37,
+        "accepted": 36
+      }
+    },
+    "standard/burst": {
+      "none": {
+        "n": 312,
+        "positive": {
+          "n": 176,
+          "hits": 174,
+          "gains": 0,
+          "losses": 0
+        },
+        "negative": {
+          "n": 112,
+          "hits": 92,
+          "gains": 0,
+          "losses": 0
+        },
+        "wrong": 0,
+        "unresolved_truth": 24,
+        "means": {
+          "post_bytes": 92.8173076923077,
+          "time": 37.58653846153846,
+          "auv_energy4": 82.47115384615384
+        },
+        "queries": 0,
+        "accepted": 0
+      },
+      "simple": {
+        "n": 312,
+        "positive": {
+          "n": 176,
+          "hits": 174,
+          "gains": 0,
+          "losses": 0
+        },
+        "negative": {
+          "n": 112,
+          "hits": 93,
+          "gains": 1,
+          "losses": 0
+        },
+        "wrong": 0,
+        "unresolved_truth": 24,
+        "means": {
+          "post_bytes": 124.67307692307692,
+          "time": 35.12179487179487,
+          "auv_energy4": 80.00641025641026
+        },
+        "queries": 294,
+        "accepted": 208
+      },
+      "gated": {
+        "n": 312,
+        "positive": {
+          "n": 176,
+          "hits": 174,
+          "gains": 0,
+          "losses": 0
+        },
+        "negative": {
+          "n": 112,
+          "hits": 93,
+          "gains": 1,
+          "losses": 0
+        },
+        "wrong": 0,
+        "unresolved_truth": 24,
+        "means": {
+          "post_bytes": 96.3173076923077,
+          "time": 37.11217948717949,
+          "auv_energy4": 81.99679487179488
+        },
+        "queries": 37,
+        "accepted": 28
+      }
+    },
+    "standard/combined": {
+      "none": {
+        "n": 312,
+        "positive": {
+          "n": 176,
+          "hits": 169,
+          "gains": 0,
+          "losses": 0
+        },
+        "negative": {
+          "n": 112,
+          "hits": 97,
+          "gains": 0,
+          "losses": 0
+        },
+        "wrong": 0,
+        "unresolved_truth": 24,
+        "means": {
+          "post_bytes": 99.7724358974359,
+          "time": 40.81089743589744,
+          "auv_energy4": 85.69551282051282
+        },
+        "queries": 0,
+        "accepted": 0
+      },
+      "simple": {
+        "n": 312,
+        "positive": {
+          "n": 176,
+          "hits": 169,
+          "gains": 0,
+          "losses": 0
+        },
+        "negative": {
+          "n": 112,
+          "hits": 97,
+          "gains": 0,
+          "losses": 0
+        },
+        "wrong": 0,
+        "unresolved_truth": 24,
+        "means": {
+          "post_bytes": 127.15705128205128,
+          "time": 38.46474358974359,
+          "auv_energy4": 83.34935897435898
+        },
+        "queries": 294,
+        "accepted": 208
+      },
+      "gated": {
+        "n": 312,
+        "positive": {
+          "n": 176,
+          "hits": 169,
+          "gains": 0,
+          "losses": 0
+        },
+        "negative": {
+          "n": 112,
+          "hits": 97,
+          "gains": 0,
+          "losses": 0
+        },
+        "wrong": 0,
+        "unresolved_truth": 24,
+        "means": {
+          "post_bytes": 102.125,
+          "time": 39.97115384615385,
+          "auv_energy4": 84.85576923076923
+        },
+        "queries": 36,
+        "accepted": 28
+      }
+    },
+    "chain/nominal": {
+      "none": {
+        "n": 312,
+        "positive": {
+          "n": 176,
+          "hits": 176,
+          "gains": 0,
+          "losses": 0
+        },
+        "negative": {
+          "n": 112,
+          "hits": 94,
+          "gains": 0,
+          "losses": 0
+        },
+        "wrong": 0,
+        "unresolved_truth": 24,
+        "means": {
+          "post_bytes": 86.75961538461539,
+          "time": 34.70192307692308,
+          "auv_energy4": 79.58653846153847
+        },
+        "queries": 0,
+        "accepted": 0
+      },
+      "simple": {
+        "n": 312,
+        "positive": {
+          "n": 176,
+          "hits": 176,
+          "gains": 0,
+          "losses": 0
+        },
+        "negative": {
+          "n": 112,
+          "hits": 94,
+          "gains": 0,
+          "losses": 0
+        },
+        "wrong": 0,
+        "unresolved_truth": 24,
+        "means": {
+          "post_bytes": 131.1602564102564,
+          "time": 30.881410256410255,
+          "auv_energy4": 75.76602564102564
+        },
+        "queries": 294,
+        "accepted": 281
+      },
+      "gated": {
+        "n": 312,
+        "positive": {
+          "n": 176,
+          "hits": 176,
+          "gains": 0,
+          "losses": 0
+        },
+        "negative": {
+          "n": 112,
+          "hits": 94,
+          "gains": 0,
+          "losses": 0
+        },
+        "wrong": 0,
+        "unresolved_truth": 24,
+        "means": {
+          "post_bytes": 91.12179487179488,
+          "time": 34.2275641025641,
+          "auv_energy4": 79.11217948717949
+        },
+        "queries": 37,
+        "accepted": 36
+      }
+    },
+    "chain/burst": {
+      "none": {
+        "n": 312,
+        "positive": {
+          "n": 176,
+          "hits": 174,
+          "gains": 0,
+          "losses": 0
+        },
+        "negative": {
+          "n": 112,
+          "hits": 92,
+          "gains": 0,
+          "losses": 0
+        },
+        "wrong": 0,
+        "unresolved_truth": 24,
+        "means": {
+          "post_bytes": 92.8173076923077,
+          "time": 37.58653846153846,
+          "auv_energy4": 82.47115384615384
+        },
+        "queries": 0,
+        "accepted": 0
+      },
+      "simple": {
+        "n": 312,
+        "positive": {
+          "n": 176,
+          "hits": 174,
+          "gains": 0,
+          "losses": 0
+        },
+        "negative": {
+          "n": 112,
+          "hits": 93,
+          "gains": 1,
+          "losses": 0
+        },
+        "wrong": 0,
+        "unresolved_truth": 24,
+        "means": {
+          "post_bytes": 124.67307692307692,
+          "time": 35.12179487179487,
+          "auv_energy4": 80.00641025641026
+        },
+        "queries": 294,
+        "accepted": 208
+      },
+      "gated": {
+        "n": 312,
+        "positive": {
+          "n": 176,
+          "hits": 174,
+          "gains": 0,
+          "losses": 0
+        },
+        "negative": {
+          "n": 112,
+          "hits": 93,
+          "gains": 1,
+          "losses": 0
+        },
+        "wrong": 0,
+        "unresolved_truth": 24,
+        "means": {
+          "post_bytes": 96.3173076923077,
+          "time": 37.11217948717949,
+          "auv_energy4": 81.99679487179488
+        },
+        "queries": 37,
+        "accepted": 28
+      }
+    },
+    "chain/combined": {
+      "none": {
+        "n": 312,
+        "positive": {
+          "n": 176,
+          "hits": 169,
+          "gains": 0,
+          "losses": 0
+        },
+        "negative": {
+          "n": 112,
+          "hits": 97,
+          "gains": 0,
+          "losses": 0
+        },
+        "wrong": 0,
+        "unresolved_truth": 24,
+        "means": {
+          "post_bytes": 99.7724358974359,
+          "time": 40.81089743589744,
+          "auv_energy4": 85.69551282051282
+        },
+        "queries": 0,
+        "accepted": 0
+      },
+      "simple": {
+        "n": 312,
+        "positive": {
+          "n": 176,
+          "hits": 169,
+          "gains": 0,
+          "losses": 0
+        },
+        "negative": {
+          "n": 112,
+          "hits": 97,
+          "gains": 0,
+          "losses": 0
+        },
+        "wrong": 0,
+        "unresolved_truth": 24,
+        "means": {
+          "post_bytes": 127.15705128205128,
+          "time": 38.46474358974359,
+          "auv_energy4": 83.34935897435898
+        },
+        "queries": 294,
+        "accepted": 208
+      },
+      "gated": {
+        "n": 312,
+        "positive": {
+          "n": 176,
+          "hits": 169,
+          "gains": 0,
+          "losses": 0
+        },
+        "negative": {
+          "n": 112,
+          "hits": 97,
+          "gains": 0,
+          "losses": 0
+        },
+        "wrong": 0,
+        "unresolved_truth": 24,
+        "means": {
+          "post_bytes": 102.125,
+          "time": 39.97115384615385,
+          "auv_energy4": 84.85576923076923
+        },
+        "queries": 36,
+        "accepted": 28
+      }
+    },
+    "branch/nominal": {
+      "none": {
+        "n": 312,
+        "positive": {
+          "n": 176,
+          "hits": 176,
+          "gains": 0,
+          "losses": 0
+        },
+        "negative": {
+          "n": 112,
+          "hits": 94,
+          "gains": 0,
+          "losses": 0
+        },
+        "wrong": 0,
+        "unresolved_truth": 24,
+        "means": {
+          "post_bytes": 85.13782051282051,
+          "time": 34.70192307692308,
+          "auv_energy4": 79.58653846153847
+        },
+        "queries": 0,
+        "accepted": 0
+      },
+      "simple": {
+        "n": 312,
+        "positive": {
+          "n": 176,
+          "hits": 176,
+          "gains": 0,
+          "losses": 0
+        },
+        "negative": {
+          "n": 112,
+          "hits": 94,
+          "gains": 0,
+          "losses": 0
+        },
+        "wrong": 0,
+        "unresolved_truth": 24,
+        "means": {
+          "post_bytes": 130.83653846153845,
+          "time": 30.881410256410255,
+          "auv_energy4": 75.76602564102564
+        },
+        "queries": 294,
+        "accepted": 281
+      },
+      "gated": {
+        "n": 312,
+        "positive": {
+          "n": 176,
+          "hits": 176,
+          "gains": 0,
+          "losses": 0
+        },
+        "negative": {
+          "n": 112,
+          "hits": 94,
+          "gains": 0,
+          "losses": 0
+        },
+        "wrong": 0,
+        "unresolved_truth": 24,
+        "means": {
+          "post_bytes": 89.84294871794872,
+          "time": 34.2275641025641,
+          "auv_energy4": 79.11217948717949
+        },
+        "queries": 37,
+        "accepted": 36
+      }
+    },
+    "branch/burst": {
+      "none": {
+        "n": 312,
+        "positive": {
+          "n": 176,
+          "hits": 173,
+          "gains": 0,
+          "losses": 0
+        },
+        "negative": {
+          "n": 112,
+          "hits": 92,
+          "gains": 0,
+          "losses": 0
+        },
+        "wrong": 0,
+        "unresolved_truth": 24,
+        "means": {
+          "post_bytes": 91.33333333333333,
+          "time": 37.58653846153846,
+          "auv_energy4": 82.47115384615384
+        },
+        "queries": 0,
+        "accepted": 0
+      },
+      "simple": {
+        "n": 312,
+        "positive": {
+          "n": 176,
+          "hits": 173,
+          "gains": 0,
+          "losses": 0
+        },
+        "negative": {
+          "n": 112,
+          "hits": 93,
+          "gains": 1,
+          "losses": 0
+        },
+        "wrong": 0,
+        "unresolved_truth": 24,
+        "means": {
+          "post_bytes": 124.27884615384616,
+          "time": 35.12179487179487,
+          "auv_energy4": 80.00641025641026
+        },
+        "queries": 294,
+        "accepted": 208
+      },
+      "gated": {
+        "n": 312,
+        "positive": {
+          "n": 176,
+          "hits": 173,
+          "gains": 0,
+          "losses": 0
+        },
+        "negative": {
+          "n": 112,
+          "hits": 93,
+          "gains": 1,
+          "losses": 0
+        },
+        "wrong": 0,
+        "unresolved_truth": 24,
+        "means": {
+          "post_bytes": 95.02564102564102,
+          "time": 37.11217948717949,
+          "auv_energy4": 81.99679487179488
+        },
+        "queries": 37,
+        "accepted": 28
+      }
+    },
+    "branch/combined": {
+      "none": {
+        "n": 312,
+        "positive": {
+          "n": 176,
+          "hits": 169,
+          "gains": 0,
+          "losses": 0
+        },
+        "negative": {
+          "n": 112,
+          "hits": 97,
+          "gains": 0,
+          "losses": 0
+        },
+        "wrong": 0,
+        "unresolved_truth": 24,
+        "means": {
+          "post_bytes": 98.73397435897436,
+          "time": 40.81089743589744,
+          "auv_energy4": 85.69551282051282
+        },
+        "queries": 0,
+        "accepted": 0
+      },
+      "simple": {
+        "n": 312,
+        "positive": {
+          "n": 176,
+          "hits": 169,
+          "gains": 0,
+          "losses": 0
+        },
+        "negative": {
+          "n": 112,
+          "hits": 97,
+          "gains": 0,
+          "losses": 0
+        },
+        "wrong": 0,
+        "unresolved_truth": 24,
+        "means": {
+          "post_bytes": 127.25,
+          "time": 38.46474358974359,
+          "auv_energy4": 83.34935897435898
+        },
+        "queries": 294,
+        "accepted": 208
+      },
+      "gated": {
+        "n": 312,
+        "positive": {
+          "n": 176,
+          "hits": 170,
+          "gains": 1,
+          "losses": 0
+        },
+        "negative": {
+          "n": 112,
+          "hits": 97,
+          "gains": 0,
+          "losses": 0
+        },
+        "wrong": 0,
+        "unresolved_truth": 24,
+        "means": {
+          "post_bytes": 101.2724358974359,
+          "time": 39.97115384615385,
+          "auv_energy4": 84.85576923076923
+        },
+        "queries": 36,
+        "accepted": 28
+      }
+    }
+  }
+}

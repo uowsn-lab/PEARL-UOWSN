@@ -1,0 +1,11 @@
+{
+  "rows": 3744,
+  "sha256": "07664cf4a7aa0e07b458a52e53b2c5d2bbe0a9d9bd5b4d6102822153bbaea38e",
+  "wrong": 0,
+  "lost_background_grants": 0,
+  "extra_background_grants": 913,
+  "oracle_interval_open": 0,
+  "negative_certified": 966,
+  "negative_tasks": 1215,
+  "unknown_tasks": 1485
+}

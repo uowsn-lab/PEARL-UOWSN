@@ -1,0 +1,255 @@
+{
+  "counts": {
+    "misses": 19,
+    "ideal_x": 10,
+    "coded_x": 10,
+    "coded_and_contact": 3
+  },
+  "records": [
+    {
+      "topology": "standard",
+      "seed": 214004100,
+      "scenario": "combined",
+      "year": 2022,
+      "block": 4,
+      "target": 11,
+      "ideal_x": false,
+      "carried_x": false,
+      "optimistic_contact_slots": [
+        19,
+        24,
+        34
+      ]
+    },
+    {
+      "topology": "standard",
+      "seed": 214005121,
+      "scenario": "combined",
+      "year": 2022,
+      "block": 5,
+      "target": 13,
+      "ideal_x": true,
+      "carried_x": true,
+      "optimistic_contact_slots": []
+    },
+    {
+      "topology": "standard",
+      "seed": 214008198,
+      "scenario": "burst",
+      "year": 2022,
+      "block": 8,
+      "target": 20,
+      "ideal_x": true,
+      "carried_x": true,
+      "optimistic_contact_slots": []
+    },
+    {
+      "topology": "standard",
+      "seed": 214008198,
+      "scenario": "combined",
+      "year": 2022,
+      "block": 8,
+      "target": 20,
+      "ideal_x": false,
+      "carried_x": false,
+      "optimistic_contact_slots": []
+    },
+    {
+      "topology": "standard",
+      "seed": 214014342,
+      "scenario": "combined",
+      "year": 2022,
+      "block": 14,
+      "target": 3,
+      "ideal_x": true,
+      "carried_x": true,
+      "optimistic_contact_slots": [
+        34,
+        39
+      ]
+    },
+    {
+      "topology": "standard",
+      "seed": 214016389,
+      "scenario": "combined",
+      "year": 2022,
+      "block": 16,
+      "target": 5,
+      "ideal_x": false,
+      "carried_x": false,
+      "optimistic_contact_slots": [
+        14,
+        19,
+        24,
+        29
+      ]
+    },
+    {
+      "topology": "chain",
+      "seed": 214004100,
+      "scenario": "combined",
+      "year": 2022,
+      "block": 4,
+      "target": 11,
+      "ideal_x": false,
+      "carried_x": false,
+      "optimistic_contact_slots": [
+        19,
+        24,
+        34
+      ]
+    },
+    {
+      "topology": "chain",
+      "seed": 214005121,
+      "scenario": "combined",
+      "year": 2022,
+      "block": 5,
+      "target": 13,
+      "ideal_x": true,
+      "carried_x": true,
+      "optimistic_contact_slots": []
+    },
+    {
+      "topology": "chain",
+      "seed": 214008198,
+      "scenario": "burst",
+      "year": 2022,
+      "block": 8,
+      "target": 20,
+      "ideal_x": true,
+      "carried_x": true,
+      "optimistic_contact_slots": []
+    },
+    {
+      "topology": "chain",
+      "seed": 214008198,
+      "scenario": "combined",
+      "year": 2022,
+      "block": 8,
+      "target": 20,
+      "ideal_x": false,
+      "carried_x": false,
+      "optimistic_contact_slots": []
+    },
+    {
+      "topology": "chain",
+      "seed": 214014342,
+      "scenario": "combined",
+      "year": 2022,
+      "block": 14,
+      "target": 3,
+      "ideal_x": true,
+      "carried_x": true,
+      "optimistic_contact_slots": [
+        34,
+        39
+      ]
+    },
+    {
+      "topology": "chain",
+      "seed": 214016389,
+      "scenario": "combined",
+      "year": 2022,
+      "block": 16,
+      "target": 5,
+      "ideal_x": false,
+      "carried_x": false,
+      "optimistic_contact_slots": [
+        14,
+        19,
+        24,
+        29
+      ]
+    },
+    {
+      "topology": "branch",
+      "seed": 214004100,
+      "scenario": "combined",
+      "year": 2022,
+      "block": 4,
+      "target": 11,
+      "ideal_x": false,
+      "carried_x": false,
+      "optimistic_contact_slots": [
+        19,
+        24,
+        34
+      ]
+    },
+    {
+      "topology": "branch",
+      "seed": 214005121,
+      "scenario": "combined",
+      "year": 2022,
+      "block": 5,
+      "target": 13,
+      "ideal_x": true,
+      "carried_x": true,
+      "optimistic_contact_slots": []
+    },
+    {
+      "topology": "branch",
+      "seed": 214006154,
+      "scenario": "combined",
+      "year": 2022,
+      "block": 6,
+      "target": 2,
+      "ideal_x": true,
+      "carried_x": true,
+      "optimistic_contact_slots": []
+    },
+    {
+      "topology": "branch",
+      "seed": 214008198,
+      "scenario": "burst",
+      "year": 2022,
+      "block": 8,
+      "target": 20,
+      "ideal_x": true,
+      "carried_x": true,
+      "optimistic_contact_slots": []
+    },
+    {
+      "topology": "branch",
+      "seed": 214008198,
+      "scenario": "combined",
+      "year": 2022,
+      "block": 8,
+      "target": 20,
+      "ideal_x": false,
+      "carried_x": false,
+      "optimistic_contact_slots": []
+    },
+    {
+      "topology": "branch",
+      "seed": 214014342,
+      "scenario": "combined",
+      "year": 2022,
+      "block": 14,
+      "target": 3,
+      "ideal_x": true,
+      "carried_x": true,
+      "optimistic_contact_slots": [
+        34,
+        39
+      ]
+    },
+    {
+      "topology": "branch",
+      "seed": 214016389,
+      "scenario": "combined",
+      "year": 2022,
+      "block": 16,
+      "target": 5,
+      "ideal_x": false,
+      "carried_x": false,
+      "optimistic_contact_slots": [
+        14,
+        19,
+        24,
+        29
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "rows": 22464,
+  "positive": 10980,
+  "negative": 7803,
+  "unknown": 3681,
+  "positive_hits": 10805,
+  "negative_hits": 6662,
+  "wrong": 0,
+  "gains": 285,
+  "losses": 5,
+  "background_lost": 0,
+  "background_gained": 6040,
+  "cells": 54,
+  "point_pass": 54,
+  "ci_pass": 41
+}

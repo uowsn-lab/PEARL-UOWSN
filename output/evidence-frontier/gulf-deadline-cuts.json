@@ -1,0 +1,108 @@
+[
+  {
+    "seed": 106013319,
+    "topology": "standard",
+    "scenario": "combined",
+    "unreachable_indices": [
+      13
+    ],
+    "required": [
+      0,
+      1,
+      3,
+      5,
+      6,
+      7,
+      9,
+      10,
+      11,
+      13
+    ],
+    "y_grants": 148,
+    "reason": "minimum additional Y energy exceeds residual"
+  },
+  {
+    "seed": 106013319,
+    "topology": "chain",
+    "scenario": "combined",
+    "unreachable_indices": [
+      13
+    ],
+    "required": [
+      0,
+      1,
+      3,
+      5,
+      6,
+      7,
+      9,
+      10,
+      11,
+      13
+    ],
+    "y_grants": 148,
+    "reason": "minimum additional Y energy exceeds residual"
+  },
+  {
+    "seed": 106010251,
+    "topology": "branch",
+    "scenario": "burst",
+    "unreachable_indices": [
+      18
+    ],
+    "required": [
+      1,
+      4,
+      8,
+      9,
+      10,
+      15,
+      16,
+      18
+    ],
+    "y_grants": 114,
+    "reason": "no later RF opportunity"
+  },
+  {
+    "seed": 106010251,
+    "topology": "branch",
+    "scenario": "combined",
+    "unreachable_indices": [
+      16
+    ],
+    "required": [
+      0,
+      3,
+      7,
+      8,
+      9,
+      13,
+      14,
+      16
+    ],
+    "y_grants": 108,
+    "reason": "no later RF opportunity"
+  },
+  {
+    "seed": 106013319,
+    "topology": "branch",
+    "scenario": "combined",
+    "unreachable_indices": [
+      13
+    ],
+    "required": [
+      0,
+      1,
+      3,
+      5,
+      6,
+      7,
+      9,
+      10,
+      11,
+      13
+    ],
+    "y_grants": 148,
+    "reason": "minimum additional Y energy exceeds residual"
+  }
+]

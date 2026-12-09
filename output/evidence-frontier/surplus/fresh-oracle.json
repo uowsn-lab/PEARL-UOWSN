@@ -1,0 +1,56 @@
+{
+  "standard/nominal": [
+    286,
+    279,
+    285,
+    285
+  ],
+  "standard/burst": [
+    286,
+    278,
+    282,
+    282
+  ],
+  "standard/combined": [
+    286,
+    262,
+    282,
+    282
+  ],
+  "chain/nominal": [
+    286,
+    279,
+    285,
+    285
+  ],
+  "chain/burst": [
+    286,
+    278,
+    282,
+    282
+  ],
+  "chain/combined": [
+    286,
+    262,
+    282,
+    282
+  ],
+  "branch/nominal": [
+    286,
+    279,
+    285,
+    285
+  ],
+  "branch/burst": [
+    286,
+    276,
+    282,
+    282
+  ],
+  "branch/combined": [
+    286,
+    260,
+    279,
+    279
+  ]
+}

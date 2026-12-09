@@ -1,0 +1,182 @@
+{
+  "41009h2022.txt.gz": {
+    "cohort": "development",
+    "station": "41009",
+    "year": 2022,
+    "path": "output/relay-turn/sources/41009h2022.txt.gz",
+    "url": "https://www.ndbc.noaa.gov/data/historical/stdmet/41009h2022.txt.gz",
+    "sha256": "a14da38ee4ca62758e10e468737f020b096ff2709b0187320896b851bc9bfb3a",
+    "hours": 8760,
+    "valid_temperature_hours": 8758,
+    "valid_change_hours": 8750
+  },
+  "41009h2023.txt.gz": {
+    "cohort": "development",
+    "station": "41009",
+    "year": 2023,
+    "path": "output/relay-turn/sources/41009h2023.txt.gz",
+    "url": "https://www.ndbc.noaa.gov/data/historical/stdmet/41009h2023.txt.gz",
+    "sha256": "55b3b8b3b5129d4b768095e4a49f2b025a995e4b3e27181d89f425e691a68909",
+    "hours": 8760,
+    "valid_temperature_hours": 6708,
+    "valid_change_hours": 6675
+  },
+  "41009h2024.txt.gz": {
+    "cohort": "development",
+    "station": "41009",
+    "year": 2024,
+    "path": "output/relay-turn/sources/41009h2024.txt.gz",
+    "url": "https://www.ndbc.noaa.gov/data/historical/stdmet/41009h2024.txt.gz",
+    "sha256": "89d5b3b2343fa0e0419f0ff4b493fdb01096df3dc8127e790970fa43afebeaf1",
+    "hours": 8784,
+    "valid_temperature_hours": 8777,
+    "valid_change_hours": 8764
+  },
+  "41013h2022.txt.gz": {
+    "cohort": "development",
+    "station": "41013",
+    "year": 2022,
+    "path": "output/relay-turn/sources/41013h2022.txt.gz",
+    "url": "https://www.ndbc.noaa.gov/data/historical/stdmet/41013h2022.txt.gz",
+    "sha256": "54bc3b2ea2ed6ff1ea7394efa7d6a6c39d10800b271c7482ea424d71082e775b",
+    "hours": 8760,
+    "valid_temperature_hours": 8757,
+    "valid_change_hours": 8748
+  },
+  "41013h2023.txt.gz": {
+    "cohort": "development",
+    "station": "41013",
+    "year": 2023,
+    "path": "output/relay-turn/sources/41013h2023.txt.gz",
+    "url": "https://www.ndbc.noaa.gov/data/historical/stdmet/41013h2023.txt.gz",
+    "sha256": "78bc6713b933f311b7ca4b68fa8b7c76595524fb1c78fbe93a727bd71a013f2b",
+    "hours": 8760,
+    "valid_temperature_hours": 8752,
+    "valid_change_hours": 8739
+  },
+  "41013h2024.txt.gz": {
+    "cohort": "development",
+    "station": "41013",
+    "year": 2024,
+    "path": "output/relay-turn/sources/41013h2024.txt.gz",
+    "url": "https://www.ndbc.noaa.gov/data/historical/stdmet/41013h2024.txt.gz",
+    "sha256": "238412d9552038efd093662be12edac4da2d0913a8cdba53c04f74eee6f1c814",
+    "hours": 8784,
+    "valid_temperature_hours": 8784,
+    "valid_change_hours": 8778
+  },
+  "42002h2022.txt.gz": {
+    "cohort": "test",
+    "station": "42002",
+    "year": 2022,
+    "path": "output/shore-checkpoint/sources/42002h2022.txt.gz",
+    "url": "https://www.ndbc.noaa.gov/data/historical/stdmet/42002h2022.txt.gz",
+    "sha256": "45ef7f0395a362c09ed215466ba4e933f98bd03d00a028ffbe512887e3e31ff0",
+    "hours": 8760,
+    "valid_temperature_hours": 7035,
+    "valid_change_hours": 7026
+  },
+  "42002h2023.txt.gz": {
+    "cohort": "test",
+    "station": "42002",
+    "year": 2023,
+    "path": "output/shore-checkpoint/sources/42002h2023.txt.gz",
+    "url": "https://www.ndbc.noaa.gov/data/historical/stdmet/42002h2023.txt.gz",
+    "sha256": "1b9906c76b1da6cb6abccf521db4e6e59d035cf341f86f2b3351507c9db54f0b",
+    "hours": 8760,
+    "valid_temperature_hours": 6675,
+    "valid_change_hours": 6668
+  },
+  "42002h2024.txt.gz": {
+    "cohort": "test",
+    "station": "42002",
+    "year": 2024,
+    "path": "output/shore-checkpoint/sources/42002h2024.txt.gz",
+    "url": "https://www.ndbc.noaa.gov/data/historical/stdmet/42002h2024.txt.gz",
+    "sha256": "b6671bb26e0f1503d2af1a27af4d89c99f933c29dc1f3d752afef7030a1e947a",
+    "hours": 8784,
+    "valid_temperature_hours": 6743,
+    "valid_change_hours": 6737
+  },
+  "42040h2022.txt.gz": {
+    "cohort": "test",
+    "station": "42040",
+    "year": 2022,
+    "path": "output/shore-checkpoint/sources/42040h2022.txt.gz",
+    "url": "https://www.ndbc.noaa.gov/data/historical/stdmet/42040h2022.txt.gz",
+    "sha256": "caa17145a3df16c62a366dabfa87c98568a729b12401fa36094fb7aa008ed11d",
+    "hours": 8760,
+    "valid_temperature_hours": 8628,
+    "valid_change_hours": 8573
+  },
+  "42040h2023.txt.gz": {
+    "cohort": "test",
+    "station": "42040",
+    "year": 2023,
+    "path": "output/shore-checkpoint/sources/42040h2023.txt.gz",
+    "url": "https://www.ndbc.noaa.gov/data/historical/stdmet/42040h2023.txt.gz",
+    "sha256": "9ba61cbe8a87172836292a07e6edd92556f883abcf2145f6cc177081e8074530",
+    "hours": 8760,
+    "valid_temperature_hours": 6911,
+    "valid_change_hours": 6822
+  },
+  "42040h2024.txt.gz": {
+    "cohort": "test",
+    "station": "42040",
+    "year": 2024,
+    "path": "output/shore-checkpoint/sources/42040h2024.txt.gz",
+    "url": "https://www.ndbc.noaa.gov/data/historical/stdmet/42040h2024.txt.gz",
+    "sha256": "68ff0a20fba382a2baa5821a67395f7173687216629f8189e390c21874e50cef",
+    "hours": 8784,
+    "valid_temperature_hours": 2468,
+    "valid_change_hours": 2417
+  },
+  "42035h2022.txt.gz": {
+    "cohort": "excluded",
+    "station": "42035",
+    "year": 2022,
+    "path": "output/shore-checkpoint/sources/42035h2022.txt.gz",
+    "url": "https://www.ndbc.noaa.gov/data/historical/stdmet/42035h2022.txt.gz",
+    "sha256": "c86f69731c2e918945523786a3593d9cf40c9f98b9a33dd68ea1751414dd2336",
+    "hours": 8760,
+    "valid_temperature_hours": 0,
+    "valid_change_hours": 0,
+    "reason": "Original test station 42035 had zero valid WTMP hours in 2022. Station 42002 replaced it for all three years before scoring. Partial gaps in included station-years remain unknown."
+  },
+  "42035h2023.txt.gz": {
+    "cohort": "excluded",
+    "station": "42035",
+    "year": 2023,
+    "path": "output/shore-checkpoint/sources/42035h2023.txt.gz",
+    "url": "https://www.ndbc.noaa.gov/data/historical/stdmet/42035h2023.txt.gz",
+    "sha256": "8cfc81536340396088e0d74ea57a9cde2432d86eced002d2d73c86a9e3a38c14",
+    "hours": 8760,
+    "valid_temperature_hours": 5114,
+    "valid_change_hours": 5107,
+    "reason": "Original test station 42035 had zero valid WTMP hours in 2022. Station 42002 replaced it for all three years before scoring. Partial gaps in included station-years remain unknown."
+  },
+  "42035h2024.txt.gz": {
+    "cohort": "excluded",
+    "station": "42035",
+    "year": 2024,
+    "path": "output/shore-checkpoint/sources/42035h2024.txt.gz",
+    "url": "https://www.ndbc.noaa.gov/data/historical/stdmet/42035h2024.txt.gz",
+    "sha256": "3d65c86b1e2007eb06ddd4ff28c44394ad6061a5d1c46de152fdbebb2890405e",
+    "hours": 8784,
+    "valid_temperature_hours": 5616,
+    "valid_change_hours": 5610,
+    "reason": "Original test station 42035 had zero valid WTMP hours in 2022. Station 42002 replaced it for all three years before scoring. Partial gaps in included station-years remain unknown."
+  },
+  "Dataset_2_clean_water_comparison_between_distances.csv": {
+    "cohort": "both",
+    "path": "output/observed-relay/sources/Dataset_2_clean_water_comparison_between_distances.csv",
+    "url": "https://zenodo.org/records/17256508/files/Dataset_2_clean_water_comparison_between_distances.csv",
+    "sha256": "997b6067a88c0a0a6e27e1ce93bbe74aa9dfdde8d61be3b37c725c9f037cf45a"
+  },
+  "Dataset_4_water_pump_comparison_between_distances.csv": {
+    "cohort": "both",
+    "path": "output/observed-relay/sources/Dataset_4_water_pump_comparison_between_distances.csv",
+    "url": "https://zenodo.org/records/17256508/files/Dataset_4_water_pump_comparison_between_distances.csv",
+    "sha256": "56ba9b0a4534fe979884a2d39a515431dc6f8a9e38c8d0e6cdf748640004db72"
+  }
+}

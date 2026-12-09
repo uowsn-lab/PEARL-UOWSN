@@ -1,0 +1,93 @@
+{
+  "selected": "info_only",
+  "static_controls": [
+    "none",
+    "fixed_rx3",
+    "fixed_reserve",
+    "fixed_reserve_end",
+    "fixed_reserve6",
+    "info_only"
+  ],
+  "validation_arms": [
+    "none",
+    "fixed_rx3",
+    "fixed_reserve",
+    "fixed_reserve_end",
+    "fixed_reserve6",
+    "info_only"
+  ],
+  "stations": {
+    "46053": "3db6aa0b4aa72c10bdd037037a2ab72015b19872e1463b6f280873653f9003bd",
+    "46086": "1bf405ae512a7522ad3a216aac526068a265cb729a91732c6c023e2935f63d56"
+  },
+  "year": 2023,
+  "seed_base": 231000000,
+  "blocks": 26,
+  "reps": 16,
+  "decision": "Promote as Chapter 4 third core mechanism iff on independent validation: wrong == 0, selected beats both none and fixed_reserve on positive hits, and 95% paired 14-day weather-block bootstrap (10,000 resamples, seed=26871) lower bound > 0 vs fixed_reserve and vs none.",
+  "bootstrap": {
+    "samples": 10000,
+    "seed": 26871
+  },
+  "development_sha256": "af1892fedfeb7cf566ee17288b29176708ecfb83544d625d7e2292e61fa2c1e1",
+  "development_scores": {
+    "info_only": [
+      1,
+      1,
+      0,
+      0.9602272727272727,
+      1558,
+      849,
+      -184.1940883190883
+    ],
+    "asym_hold3": [
+      1,
+      0,
+      -9,
+      0.9602272727272727,
+      1558,
+      849,
+      -184.2863247863248
+    ],
+    "asym_quantum": [
+      1,
+      1,
+      0,
+      0.9090909090909091,
+      1531,
+      851,
+      -184.5395299145299
+    ],
+    "asym_endgame": [
+      1,
+      0,
+      -6,
+      0.9602272727272727,
+      1558,
+      851,
+      -184.30306267806267
+    ],
+    "asym_endgame_quant": [
+      1,
+      1,
+      0,
+      0.9090909090909091,
+      1531,
+      851,
+      -184.53169515669515
+    ],
+    "asym_endgame_commit": [
+      1,
+      1,
+      0,
+      0.9090909090909091,
+      1531,
+      851,
+      -184.55092592592592
+    ]
+  },
+  "code": {
+    "asymmetric_reserve.py": "7e6e53914f790a265274ad359eddc0081346113f319b80b87ba1863011120bc1",
+    "asymmetric_study.py": "0a677623a2be03fc6a560aeda79c186f8c283b662e892fbd1713083548a9a539"
+  }
+}

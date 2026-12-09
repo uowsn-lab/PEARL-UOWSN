@@ -1,0 +1,722 @@
+{
+  "standard/nominal": {
+    "positive": 266,
+    "negative": 150,
+    "total": 416,
+    "menu": 266,
+    "arms": {
+      "baseline": {
+        "hit": 263,
+        "early": 0,
+        "post": 263,
+        "pending": 266,
+        "negative": 133,
+        "mean_pre": 167.24278846153845,
+        "mean_post": 89.63221153846153,
+        "rate_ci": [
+          0.9761904761904762,
+          1.0
+        ],
+        "delta_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "chronological": {
+        "hit": 264,
+        "early": 0,
+        "post": 264,
+        "pending": 266,
+        "negative": 133,
+        "mean_pre": 165.01923076923077,
+        "mean_post": 89.63221153846153,
+        "rate_ci": [
+          0.9810606060606061,
+          1.0
+        ],
+        "delta_ci": [
+          0.0,
+          0.011811023622047244
+        ]
+      },
+      "wake7_0": {
+        "hit": 266,
+        "early": 0,
+        "post": 266,
+        "pending": 266,
+        "negative": 134,
+        "mean_pre": 175.31490384615384,
+        "mean_post": 89.69711538461539,
+        "rate_ci": [
+          1.0,
+          1.0
+        ],
+        "delta_ci": [
+          0.0,
+          0.023809523809523808
+        ]
+      },
+      "prefix5": {
+        "hit": 263,
+        "early": 0,
+        "post": 263,
+        "pending": 266,
+        "negative": 133,
+        "mean_pre": 177.02884615384616,
+        "mean_post": 89.69951923076923,
+        "rate_ci": [
+          0.9746376811594203,
+          1.0
+        ],
+        "delta_ci": [
+          -0.011153456694224047,
+          0.010948905109489052
+        ]
+      }
+    },
+    "paid_oracle": 263,
+    "relaxed_y": 266,
+    "rescheduled_witness": 266,
+    "threshold": 253
+  },
+  "standard/burst": {
+    "positive": 266,
+    "negative": 150,
+    "total": 416,
+    "menu": 264,
+    "arms": {
+      "baseline": {
+        "hit": 260,
+        "early": 0,
+        "post": 260,
+        "pending": 266,
+        "negative": 130,
+        "mean_pre": 157.98557692307693,
+        "mean_post": 94.46634615384616,
+        "rate_ci": [
+          0.9595588235294118,
+          0.9923954372623575
+        ],
+        "delta_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "chronological": {
+        "hit": 261,
+        "early": 0,
+        "post": 261,
+        "pending": 266,
+        "negative": 130,
+        "mean_pre": 156.40865384615384,
+        "mean_post": 94.46634615384616,
+        "rate_ci": [
+          0.9637096774193549,
+          0.9952878212242806
+        ],
+        "delta_ci": [
+          0.0,
+          0.011811023622047244
+        ]
+      },
+      "wake7_0": {
+        "hit": 261,
+        "early": 0,
+        "post": 261,
+        "pending": 266,
+        "negative": 131,
+        "mean_pre": 166.29326923076923,
+        "mean_post": 94.4326923076923,
+        "rate_ci": [
+          0.9652509652509652,
+          0.9932676767676768
+        ],
+        "delta_ci": [
+          0.0,
+          0.012001204819277102
+        ]
+      },
+      "prefix5": {
+        "hit": 263,
+        "early": 0,
+        "post": 263,
+        "pending": 266,
+        "negative": 130,
+        "mean_pre": 168.28365384615384,
+        "mean_post": 94.48557692307692,
+        "rate_ci": [
+          0.9752650176678446,
+          1.0
+        ],
+        "delta_ci": [
+          0.0,
+          0.025735688588740212
+        ]
+      }
+    },
+    "paid_oracle": 260,
+    "relaxed_y": 265,
+    "rescheduled_witness": 265,
+    "threshold": 253
+  },
+  "standard/combined": {
+    "positive": 266,
+    "negative": 150,
+    "total": 416,
+    "menu": 257,
+    "arms": {
+      "baseline": {
+        "hit": 243,
+        "early": 0,
+        "post": 243,
+        "pending": 266,
+        "negative": 121,
+        "mean_pre": 209.36778846153845,
+        "mean_post": 105.36057692307692,
+        "rate_ci": [
+          0.8669287634408602,
+          0.9523809523809523
+        ],
+        "delta_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "chronological": {
+        "hit": 240,
+        "early": 0,
+        "post": 240,
+        "pending": 266,
+        "negative": 121,
+        "mean_pre": 208.74759615384616,
+        "mean_post": 105.25961538461539,
+        "rate_ci": [
+          0.8483516393442623,
+          0.9473733491030948
+        ],
+        "delta_ci": [
+          -0.02479412109489479,
+          0.0
+        ]
+      },
+      "wake7_0": {
+        "hit": 255,
+        "early": 0,
+        "post": 255,
+        "pending": 266,
+        "negative": 125,
+        "mean_pre": 208.86057692307693,
+        "mean_post": 104.85336538461539,
+        "rate_ci": [
+          0.92578125,
+          0.9844373058245106
+        ],
+        "delta_ci": [
+          0.02026958638800744,
+          0.07490870786516853
+        ]
+      },
+      "prefix5": {
+        "hit": 241,
+        "early": 0,
+        "post": 241,
+        "pending": 266,
+        "negative": 121,
+        "mean_pre": 211.74519230769232,
+        "mean_post": 105.38461538461539,
+        "rate_ci": [
+          0.856561576571941,
+          0.9479224537037036
+        ],
+        "delta_ci": [
+          -0.026024732286522776,
+          0.01115345669422404
+        ]
+      }
+    },
+    "paid_oracle": 244,
+    "relaxed_y": 260,
+    "rescheduled_witness": 260,
+    "threshold": 253
+  },
+  "chain/nominal": {
+    "positive": 266,
+    "negative": 150,
+    "total": 416,
+    "menu": 266,
+    "arms": {
+      "baseline": {
+        "hit": 263,
+        "early": 0,
+        "post": 263,
+        "pending": 266,
+        "negative": 133,
+        "mean_pre": 167.24278846153845,
+        "mean_post": 89.63221153846153,
+        "rate_ci": [
+          0.9761904761904762,
+          1.0
+        ],
+        "delta_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "chronological": {
+        "hit": 264,
+        "early": 0,
+        "post": 264,
+        "pending": 266,
+        "negative": 133,
+        "mean_pre": 165.01923076923077,
+        "mean_post": 89.63221153846153,
+        "rate_ci": [
+          0.9810606060606061,
+          1.0
+        ],
+        "delta_ci": [
+          0.0,
+          0.011811023622047244
+        ]
+      },
+      "wake7_0": {
+        "hit": 266,
+        "early": 0,
+        "post": 266,
+        "pending": 266,
+        "negative": 134,
+        "mean_pre": 175.31490384615384,
+        "mean_post": 89.69711538461539,
+        "rate_ci": [
+          1.0,
+          1.0
+        ],
+        "delta_ci": [
+          0.0,
+          0.023809523809523808
+        ]
+      },
+      "prefix5": {
+        "hit": 263,
+        "early": 0,
+        "post": 263,
+        "pending": 266,
+        "negative": 133,
+        "mean_pre": 177.02884615384616,
+        "mean_post": 89.69951923076923,
+        "rate_ci": [
+          0.9746376811594203,
+          1.0
+        ],
+        "delta_ci": [
+          -0.011153456694224047,
+          0.010948905109489052
+        ]
+      }
+    },
+    "paid_oracle": 263,
+    "relaxed_y": 266,
+    "rescheduled_witness": 266,
+    "threshold": 253
+  },
+  "chain/burst": {
+    "positive": 266,
+    "negative": 150,
+    "total": 416,
+    "menu": 264,
+    "arms": {
+      "baseline": {
+        "hit": 260,
+        "early": 0,
+        "post": 260,
+        "pending": 266,
+        "negative": 130,
+        "mean_pre": 157.98557692307693,
+        "mean_post": 94.46634615384616,
+        "rate_ci": [
+          0.9595588235294118,
+          0.9923954372623575
+        ],
+        "delta_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "chronological": {
+        "hit": 261,
+        "early": 0,
+        "post": 261,
+        "pending": 266,
+        "negative": 130,
+        "mean_pre": 156.40865384615384,
+        "mean_post": 94.46634615384616,
+        "rate_ci": [
+          0.9637096774193549,
+          0.9952878212242806
+        ],
+        "delta_ci": [
+          0.0,
+          0.011811023622047244
+        ]
+      },
+      "wake7_0": {
+        "hit": 261,
+        "early": 0,
+        "post": 261,
+        "pending": 266,
+        "negative": 131,
+        "mean_pre": 166.29326923076923,
+        "mean_post": 94.4326923076923,
+        "rate_ci": [
+          0.9652509652509652,
+          0.9932676767676768
+        ],
+        "delta_ci": [
+          0.0,
+          0.012001204819277102
+        ]
+      },
+      "prefix5": {
+        "hit": 263,
+        "early": 0,
+        "post": 263,
+        "pending": 266,
+        "negative": 130,
+        "mean_pre": 168.28365384615384,
+        "mean_post": 94.48557692307692,
+        "rate_ci": [
+          0.9752650176678446,
+          1.0
+        ],
+        "delta_ci": [
+          0.0,
+          0.025735688588740212
+        ]
+      }
+    },
+    "paid_oracle": 260,
+    "relaxed_y": 265,
+    "rescheduled_witness": 265,
+    "threshold": 253
+  },
+  "chain/combined": {
+    "positive": 266,
+    "negative": 150,
+    "total": 416,
+    "menu": 257,
+    "arms": {
+      "baseline": {
+        "hit": 243,
+        "early": 0,
+        "post": 243,
+        "pending": 266,
+        "negative": 121,
+        "mean_pre": 209.36778846153845,
+        "mean_post": 105.36057692307692,
+        "rate_ci": [
+          0.8669287634408602,
+          0.9523809523809523
+        ],
+        "delta_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "chronological": {
+        "hit": 240,
+        "early": 0,
+        "post": 240,
+        "pending": 266,
+        "negative": 121,
+        "mean_pre": 208.74759615384616,
+        "mean_post": 105.25961538461539,
+        "rate_ci": [
+          0.8483516393442623,
+          0.9473733491030948
+        ],
+        "delta_ci": [
+          -0.02479412109489479,
+          0.0
+        ]
+      },
+      "wake7_0": {
+        "hit": 255,
+        "early": 0,
+        "post": 255,
+        "pending": 266,
+        "negative": 125,
+        "mean_pre": 208.86057692307693,
+        "mean_post": 104.85336538461539,
+        "rate_ci": [
+          0.92578125,
+          0.9844373058245106
+        ],
+        "delta_ci": [
+          0.02026958638800744,
+          0.07490870786516853
+        ]
+      },
+      "prefix5": {
+        "hit": 241,
+        "early": 0,
+        "post": 241,
+        "pending": 266,
+        "negative": 121,
+        "mean_pre": 211.74519230769232,
+        "mean_post": 105.38461538461539,
+        "rate_ci": [
+          0.856561576571941,
+          0.9479224537037036
+        ],
+        "delta_ci": [
+          -0.026024732286522776,
+          0.01115345669422404
+        ]
+      }
+    },
+    "paid_oracle": 244,
+    "relaxed_y": 260,
+    "rescheduled_witness": 260,
+    "threshold": 253
+  },
+  "branch/nominal": {
+    "positive": 266,
+    "negative": 150,
+    "total": 416,
+    "menu": 266,
+    "arms": {
+      "baseline": {
+        "hit": 263,
+        "early": 0,
+        "post": 263,
+        "pending": 266,
+        "negative": 133,
+        "mean_pre": 176.39903846153845,
+        "mean_post": 87.76682692307692,
+        "rate_ci": [
+          0.9761904761904762,
+          1.0
+        ],
+        "delta_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "chronological": {
+        "hit": 264,
+        "early": 0,
+        "post": 264,
+        "pending": 266,
+        "negative": 133,
+        "mean_pre": 173.71634615384616,
+        "mean_post": 87.73798076923077,
+        "rate_ci": [
+          0.9810606060606061,
+          1.0
+        ],
+        "delta_ci": [
+          0.0,
+          0.011811023622047244
+        ]
+      },
+      "wake7_0": {
+        "hit": 266,
+        "early": 0,
+        "post": 266,
+        "pending": 266,
+        "negative": 134,
+        "mean_pre": 184.48076923076923,
+        "mean_post": 87.82451923076923,
+        "rate_ci": [
+          1.0,
+          1.0
+        ],
+        "delta_ci": [
+          0.0,
+          0.023809523809523808
+        ]
+      },
+      "prefix5": {
+        "hit": 263,
+        "early": 0,
+        "post": 263,
+        "pending": 266,
+        "negative": 133,
+        "mean_pre": 185.07692307692307,
+        "mean_post": 87.76682692307692,
+        "rate_ci": [
+          0.9746376811594203,
+          1.0
+        ],
+        "delta_ci": [
+          -0.011153456694224047,
+          0.010948905109489052
+        ]
+      }
+    },
+    "paid_oracle": 263,
+    "relaxed_y": 266,
+    "rescheduled_witness": 266,
+    "threshold": 253
+  },
+  "branch/burst": {
+    "positive": 266,
+    "negative": 150,
+    "total": 416,
+    "menu": 264,
+    "arms": {
+      "baseline": {
+        "hit": 259,
+        "early": 0,
+        "post": 259,
+        "pending": 266,
+        "negative": 131,
+        "mean_pre": 162.64423076923077,
+        "mean_post": 92.85576923076923,
+        "rate_ci": [
+          0.9545411337711719,
+          0.9890918972332016
+        ],
+        "delta_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "chronological": {
+        "hit": 259,
+        "early": 0,
+        "post": 259,
+        "pending": 266,
+        "negative": 131,
+        "mean_pre": 160.78846153846155,
+        "mean_post": 92.90865384615384,
+        "rate_ci": [
+          0.9550148193317828,
+          0.9890540593955044
+        ],
+        "delta_ci": [
+          -0.010871548714693747,
+          0.010948905109489052
+        ]
+      },
+      "wake7_0": {
+        "hit": 260,
+        "early": 0,
+        "post": 260,
+        "pending": 266,
+        "negative": 132,
+        "mean_pre": 171.11298076923077,
+        "mean_post": 92.97596153846153,
+        "rate_ci": [
+          0.9596774193548387,
+          0.9923378959375274
+        ],
+        "delta_ci": [
+          0.0,
+          0.012001204819277102
+        ]
+      },
+      "prefix5": {
+        "hit": 262,
+        "early": 0,
+        "post": 262,
+        "pending": 266,
+        "negative": 131,
+        "mean_pre": 172.18028846153845,
+        "mean_post": 92.9375,
+        "rate_ci": [
+          0.9708029197080292,
+          0.9964288891713269
+        ],
+        "delta_ci": [
+          -0.003891430569066148,
+          0.02962962962962963
+        ]
+      }
+    },
+    "paid_oracle": 259,
+    "relaxed_y": 265,
+    "rescheduled_witness": 265,
+    "threshold": 253
+  },
+  "branch/combined": {
+    "positive": 266,
+    "negative": 150,
+    "total": 416,
+    "menu": 259,
+    "arms": {
+      "baseline": {
+        "hit": 246,
+        "early": 0,
+        "post": 246,
+        "pending": 266,
+        "negative": 122,
+        "mean_pre": 215.4278846153846,
+        "mean_post": 104.02163461538461,
+        "rate_ci": [
+          0.8804731777116884,
+          0.9616931078187142
+        ],
+        "delta_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "chronological": {
+        "hit": 237,
+        "early": 0,
+        "post": 237,
+        "pending": 266,
+        "negative": 122,
+        "mean_pre": 215.16346153846155,
+        "mean_post": 104.07932692307692,
+        "rate_ci": [
+          0.8393505054701564,
+          0.9356094833880978
+        ],
+        "delta_ci": [
+          -0.053851351351351356,
+          -0.015441056820367182
+        ]
+      },
+      "wake7_0": {
+        "hit": 257,
+        "early": 0,
+        "post": 257,
+        "pending": 266,
+        "negative": 126,
+        "mean_pre": 214.1971153846154,
+        "mean_post": 103.58173076923077,
+        "rate_ci": [
+          0.935251798561151,
+          0.9891333567087424
+        ],
+        "delta_ci": [
+          0.016806017709097062,
+          0.07083415354330708
+        ]
+      },
+      "prefix5": {
+        "hit": 236,
+        "early": 0,
+        "post": 236,
+        "pending": 266,
+        "negative": 122,
+        "mean_pre": 217.9783653846154,
+        "mean_post": 104.17067307692308,
+        "rate_ci": [
+          0.8393574297188755,
+          0.9288587624185449
+        ],
+        "delta_ci": [
+          -0.06498575321244311,
+          -0.010295448830777043
+        ]
+      }
+    },
+    "paid_oracle": 247,
+    "relaxed_y": 260,
+    "rescheduled_witness": 260,
+    "threshold": 253
+  }
+}
