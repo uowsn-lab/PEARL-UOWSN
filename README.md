@@ -2,7 +2,11 @@
 
 Reference implementation, 3D directional optical network and AUV rendezvous simulator, offline two-hop reachability oracles, baseline implementations, and multi-ocean trace-driven evaluation suite for **PEARL** (*Prefix-certified Energy-Aware Recovery over Light*).
 
-> **Double-Anonymous Review Notice:** This artifact repository has been prepared for anonymous peer review. Author names and institutional metadata are intentionally omitted during review.
+**Authors:** Yang Chi<sup>1,*</sup>, Chi Lin<sup>2</sup>, Haipeng Dai<sup>3</sup>, Yu Tian<sup>2</sup>, Xin Fan<sup>2</sup>, and Zhongxuan Luo<sup>2</sup>  
+<sup>1</sup> School of Computer Science and Technology, Shandong Technology and Business University, Yantai, China  
+<sup>2</sup> School of Software Technology & DUT-RU International School of Information Science and Engineering, Dalian University of Technology, Dalian, China  
+<sup>3</sup> State Key Laboratory for Novel Software Technology, Nanjing University, Nanjing, China  
+<sup>*</sup> Corresponding author: `chiyang@mail.dlut.edu.cn`
 
 ## Repository Structure
 
@@ -41,6 +45,8 @@ PEARL-UOWSN/
 Requires **Python 3.10+**, `numpy`, and `matplotlib`:
 
 ```bash
+git clone https://github.com/uowsn-lab/PEARL-UOWSN.git
+cd PEARL-UOWSN
 pip install -r requirements.txt
 ```
 
@@ -67,7 +73,7 @@ python -m analysis.ch6_metrics
 python -m analysis.ch6_sensitivity
 ```
 
-Regenerate the evaluation figures (outputs to `paper/figures/` by default; ensure the output directory exists):
+Regenerate the evaluation figures (outputs to `paper/figures/` by default):
 
 ```bash
 mkdir -p paper/figures
@@ -77,7 +83,7 @@ python -m analysis.plot_ch6_sensitivity
 
 ## Key Verified Results
 
-Across **6 NOAA NDBC ocean cohorts** × **3 topologies** (`Ring`, `Chain`, `Branch`) × **3 stress regimes** (`Nominal`, `Burst Outage`, `Combined Stress`) totaling **54 operating conditions (22,464 runs)**:
+Across **6 NOAA NDBC ocean cohorts** x **3 topologies** (`Ring`, `Chain`, `Branch`) x **3 stress regimes** (`Nominal`, `Burst Outage`, `Combined Stress`) totaling **54 operating conditions (22,464 runs)**:
 
 | Metric | PEARL | Strongest External Baseline (GAMD) | Offline Optimum (`R*`) |
 | --- | :---: | :---: | :---: |
@@ -91,7 +97,21 @@ Across **6 NOAA NDBC ocean cohorts** × **3 topologies** (`Ring`, `Chain`, `Bran
 ## Data Sources & Attribution
 
 - **Sea-Water Temperature Streams:** Public-domain hourly buoy observations from the NOAA National Data Buoy Center (NDBC), archived under `output/*/sources/`.
-- **Underwater Optical Channel Profiles:** Short-range underwater OFDM bit-error-rate reference tables mapped from Dratnal et al., *IEEE Commun. Lett.*, vol. 30, pp. 1375–1379, 2026.
+- **Underwater Optical Channel Profiles:** Short-range underwater OFDM bit-error-rate reference tables mapped from Dratnal et al., *IEEE Commun. Lett.*, vol. 30, pp. 1375-1379, 2026.
+
+## Citation
+
+If you find this code or benchmark useful in your research, please cite:
+
+```bibtex
+@article{chi2026pearl,
+  author  = {Yang Chi and Chi Lin and Haipeng Dai and Yu Tian and Xin Fan and Zhongxuan Luo},
+  title   = {{PEARL}: Certified Post-Outage Alert Recovery via Mobile Checkpointing in {3D} {UOWSNs}},
+  journal = {IEEE Transactions on Mobile Computing},
+  year    = {2026},
+  note    = {Submitted}
+}
+```
 
 ## License
 
